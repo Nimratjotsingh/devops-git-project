@@ -1,0 +1,1 @@
+This is a sample feature file added in the feature-setup branch.
